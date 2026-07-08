@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Movie Search App</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <header>
+        <h1>🎬 Movie Search</h1>
+
+        <div class="search-box">
+            <input
+                type="text"
+                id="movieInput"
+                placeholder="Search any movie..."
+            >
+            <button id="searchBtn">Search</button>
+        </div>
+    </header>
+
+    <main>
+
+        <div id="loading" class="hidden">
+            <p>Loading...</p>
+        </div>
+
+        <div id="error" class="hidden">
+            <p>Movie not found.</p>
+        </div>
+
+        <div id="movieContainer">
+
+            <div class="movie-card hidden" id="movieCard">
+
+                <img
+                    id="poster"
+                    src=""
+                    alt="Movie Poster"
+                >
+
+                <div class="movie-info">
+
+                    <h2 id="title"></h2>
+
+                    <p>
+                        <strong>⭐ IMDb:</strong>
+                        <span id="rating"></span>
+                    </p>
+
+                    <p>
+                        <strong>📅 Year:</strong>
+                        <span id="year"></span>
+                    </p>
+
+                    <p>
+                        <strong>🎭 Genre:</strong>
+                        <span id="genre"></span>
+                    </p>
+
+                    <p>
+                        <strong>🎬 Director:</strong>
+                        <span id="director"></span>
+                    </p>
+
+                    <p>
+                        <strong>⏱ Runtime:</strong>
+                        <span id="runtime"></span>
+                    </p>
+
+                    <p class="plot" id="plot"></p>
+
+                    <button id="favBtn">
+                        ❤️ Add to Favorites
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <section class="favorites">
+
+            <h2>❤️ Favorites</h2>
+
+            <div id="favoriteList"></div>
+
+        </section>
+
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
